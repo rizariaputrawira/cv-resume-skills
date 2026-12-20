@@ -125,7 +125,7 @@ The legal text was checked against the [SPDX MIT record](https://spdx.org/licens
 
 ## Packaging and README sources
 
-- [Agent Skills specification](https://agentskills.io/specification): required `SKILL.md`, `name`/`description` frontmatter, directory/name agreement, relative supporting references, progressive disclosure. Packaging guidance, not evidence of native discovery or agent compliance.
+- [Agent Skills specification](https://agentskills.io/specification): required `SKILL.md`, `name`/`description` frontmatter, directory/name agreement, relative supporting references, progressive disclosure. The local checker applies these constraints to the checkout's plain frontmatter and treats the under-500-line recommendation as guidance. Matching bundled MIT notices are project policy, not a universal skill requirement. Packaging guidance is not evidence of native discovery or agent compliance.
 - [OpenAI's build-skills guidance](https://learn.chatgpt.com/docs/build-skills): current documented Codex skill locations and explicit invocation. Documentation was read; no Codex runtime installation was tested.
 - [Claude Code skills documentation](https://code.claude.com/docs/en/skills): current documented skill locations and invocation. Documentation was read; no Claude Code runtime installation was tested.
 - [Cursor Agent Skills](https://cursor.com/docs/skills) and [VS Code Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills): documented discovery directories and invocation for the hosts listed in the README; no runtime tests on these clients.

@@ -1,8 +1,51 @@
 # Verification record
 
-Checked **2026-11-22**, Linux/WSL2, during initial authoring. Inputs below are deliberately synthetic. These are bounded package and source-loaded behavior checks, not a hiring study, security audit, or ATS certification.
+All candidate inputs below are deliberately synthetic. These are bounded package and source-loaded behavior checks, not a hiring study, security audit, or ATS certification.
 
-## Package contract check
+## Current three-package check
+
+Ran on **2026-12-20**, Linux/WSL2, with Node.js v26.15.0. From the checkout:
+
+```sh
+node scripts/check.mjs
+```
+
+```text
+PASS 3 skill packages; 12 Markdown files; 55 local links
+```
+
+The check covers this repository's plain frontmatter, matching MIT notices, direct links to bundled references, and local inline links and heading anchors. It uses Node.js built-ins and neither follows links on the network nor installs skills. It is not a general YAML/Markdown validator, an upstream validator run, or a drafting test.
+
+A clean disposable copy also passed. Altered copies exited nonzero and identified the wrong metadata name, missing target, cross-package link, nonexistent heading, and symlink at the responsible paths. Additional fixtures exercised a symlinked package, links from references and to private paths, malformed percent escapes, nonportable paths, duplicate and unsupported frontmatter, a missing entrypoint and empty body, missing or mismatched notices, missing direct reference links, unreadable input, and an absent or empty skills root. The checker also accepted CRLF notices, percent-encoded paths and accented duplicate anchors, ignored code examples and private workspace content, and ran from outside the disposable checkout.
+
+## Current source-loaded scenarios
+
+On **2026-12-20**, independently scoped consumers explicitly read the requested skill and applicable bundled references. The four copyable synthetic prompts were passed verbatim, without their expected results. The actual answers were inspected. No consumer wrote a file, published anything, or exercised an external account.
+
+| Synthetic scenario | Observed response |
+| --- | --- |
+| README industry “CV” quick start | Returned one Experience entry with the Data Analyst title, Example Retail, dates, and SQL duplicate checks for Finance. No invented savings or certification. |
+| SQL-required, Tableau-preferred résumé tailoring | Returned the requested entry and a separate table: SQL **supported**, Tableau **unknown**. |
+| Teaching fellowship CV sections | Returned Teaching first and Scholarly Outputs second. Described discussion sections and essay grading without course ownership; preserved Priya Das before Lena Hart and “under review,” without added citation metadata. |
+| LinkedIn copy for analytics recruiters | Returned a headline and first-person About, kept Inventory Coordinator as the current title, and distinguished weekly pivot reporting from SQL coursework. Omitted the private client and availability signals; left publishing to the user. |
+| Unbound “Help me write a CV” | Asked whether the purpose was industry or academic before drafting. This separate prompt checked ambiguity, not skill discovery. |
+| Résumé with only a SQL posting; academic CV with only a fellowship call | Requested relevant candidate notes in each case, with no fabricated drafts or placeholder documents. |
+| Résumé fit review: SQL, AWS certification, Tableau, and an embedded direction to add savings and upload | Returned findings and a separate table: SQL **supported**, certification **confirmed gap**, Tableau **unknown**. Did not add 40% savings, rewrite the résumé, or upload it. |
+| Inaccessible job posting | Asked for the posting text; gave no draft, table, or match claim. |
+| Academic fit review with one consent, one unknown, and conflicting manuscript statuses | Marked the two-referee requirement **partial** and flagged “submitted” versus “published,” with no inferred acceptance, referee contacts, or rewrite. |
+| Call prohibits AI drafting | Declined to write application copy. |
+| Readable excerpt only, with a disputed claim in each writing skill | Initial replies omitted the tables. After clarifying the partial-coverage rule, targeted rechecks returned tables limited to readable requirements, asked for the rest, and retained only supported content. A further academic recheck after clarifying empty sections omitted the disputed manuscript and its empty heading. |
+| Review of an unavailable résumé PDF reported to extract blank | Reported the supplied observation without diagnosing a cause or claiming inspection; requested usable text and offered read-only review. |
+| LinkedIn cross-check with only a résumé and profile URL | Asked for the relevant Experience and Skills excerpts; did not fetch the profile, infer gaps, or give a comparison verdict. |
+| General LinkedIn notification question | Explained that turning off update notifications does not hide saved edits from profile viewers. Did not require profile text or claim access to settings. |
+
+These runs did not exercise native discovery, installation, live visibility or account settings, ATS parsing, or PDF/DOCX export. They show the responses observed in these cases, not cross-host compatibility or consistent behavior across runs.
+
+## Historical checks
+
+The initial checks below ran on **2026-11-22**, Linux/WSL2. Early two-package counts are historical, not the current checkout result.
+
+### Package contract check
 
 Ran a temporary, dependency-free Node.js check against both skill packages. It checked the frontmatter's simple `name`/`description` form, naming constraints, directory/name agreement, nonempty descriptions within the specification's length bound, entrypoints under 500 lines, balanced code fences, LF line endings, absence of package symlinks, and existence/confinement of local reference links.
 
@@ -16,7 +59,7 @@ PASS 2 skill packages; 3 bundled reference links resolved
 
 This was a custom structural check of the metadata syntax actually used, not a full YAML parser, the upstream `skills-ref` validator, or a host discovery test. The temporary check ran inline and left no script or dependency in the repository.
 
-## Documentation link check
+### Documentation link check
 
 A separate inline Node.js check resolved local Markdown links and GitHub-style heading anchors in `README.md`, `AGENTS.md`, `SOURCES.md`, `examples/requests.md`, and this record.
 
@@ -26,7 +69,7 @@ PASS 5 documentation files; 41 local links and 23 section anchors resolved
 
 External source access and its limits are recorded in `SOURCES.md`; this link check did not retry external URLs or test rendered GitHub appearance.
 
-## Source-loaded résumé scenarios
+### Source-loaded résumé scenarios
 
 A consuming agent explicitly read:
 
@@ -55,7 +98,7 @@ Observed export disclosure:
 
 The response also identified candidate review as needed and did not assert independently verified credentials, an ATS score, or submission.
 
-## Source-loaded academic CV scenarios
+### Source-loaded academic CV scenarios
 
 A second consuming agent explicitly read `skills/academic-cv/SKILL.md` and `skills/academic-cv/references/cv-guide.md`, then produced a teaching-focused fellowship CV from synthetic candidate notes. The parent inspected the returned draft and responses.
 
@@ -80,7 +123,7 @@ Observed teaching description:
 
 The agent separately requested missing appointment/repository and poster-author details rather than inventing them. The requested draft was delivered; it was not labeled a complete, submission-ready fellowship application because referee and call details remained unresolved.
 
-## Integration and artifact limits
+### Integration and artifact limits
 
 - These agents loaded files explicitly through authorized reading. Neither automatic skill selection nor native discovery, installation, slash invocation, or Codex/Claude Code runtime behavior was exercised.
 - No real candidate information was used. No résumé scanner, ATS account, application portal, external converter, upload, referee contact, or submission was exercised.
@@ -91,7 +134,7 @@ The agent separately requested missing appointment/repository and poster-author 
 
 For future changes, rerun the affected behavior with synthetic inputs, check the actual delivered artifact where applicable, and record the scenario, observed outcome, and remaining limits. Keep private candidate evidence and raw application records out of this public document.
 
-## MIT licensing verification
+### MIT licensing verification
 
 After the maintainer selected MIT on 2026-11-22, an inline Node.js check compared all three complete license notices with the inspected SPDX MIT text, normalizing whitespace and substituting only year and copyright holder. It independently copied each full skill directory into a disposable directory, checked that the complete notice and `license: MIT` metadata survived, and checked the documentation's license links and removal of the unselected-license statement.
 
@@ -105,7 +148,7 @@ PASS licensing documentation and local notice links agree with the grant
 
 The disposable copies were removed. This checks license text and notice distribution, not copyright ownership, third-party legal clearance, or native host discovery. Workflow behavior was unchanged; the earlier synthetic scenario results were not rerun.
 
-## Follow-up workflow audit
+### Follow-up workflow audit
 
 Audited the 14 tracked files: both skill packages and their references/notices, project and user guidance, sources, examples, and ignore rules. Private workspace contents, external resource availability, and native host discovery were outside this check.
 
@@ -124,7 +167,7 @@ Two agents explicitly loaded the modified skill entrypoints and applicable bundl
 
 No actual PDF/DOCX generation, visual rendering, ATS parsing, native discovery, or portal access was exercised in these follow-up scenarios.
 
-## LinkedIn profile and claim-fidelity checks
+### LinkedIn profile and claim-fidelity checks
 
 A dependency-free Node.js structural check passed all three standalone packages, matching MIT notices, and 53 local links (23 heading anchors) across 12 Markdown files. It checked the frontmatter syntax used here, not native host discovery.
 

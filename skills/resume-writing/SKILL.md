@@ -1,6 +1,6 @@
 ---
 name: resume-writing
-description: Create, revise, review, translate, or tailor an industry résumé or job-application CV; use for ATS-friendly formatting, evidence-based bullets, or matching a résumé to a job description. Not for an academic CV, cover letter, LinkedIn profile, or application submission.
+description: Create, revise, review, translate, or tailor an industry résumé or job-application CV; use for ATS parsing-risk review and conservative formatting, evidence-based bullets, or matching a résumé to a job description. Not for an academic CV, cover letter, LinkedIn profile, or application submission.
 license: MIT
 ---
 
@@ -14,7 +14,9 @@ Identify the requested task, audience, destination, language, and deliverable us
 
 - Route by purpose, not the word “CV”: use this workflow for industry applications, not scholarly records. Ask whether the document is for industry or academia only when the purpose cannot be inferred and changes the result.
 - For review only, inspect the supplied material and return findings, not edited files or a new résumé. For layout- or ATS-only review, do not require a work history or job posting; report which content, if any, you could not inspect or corroborate.
-- For creation, start with the candidate's draft or notes. A general résumé does not require a posting. If job-specific tailoring is requested but the posting is missing, incomplete, or inaccessible, ask for the relevant text; clearly label any work completed without it as not job-tailored. A suitable draft may still be possible from the facts already supplied.
+- For drafting, start with the candidate's draft or notes. If only a posting is supplied, ask for personal evidence relevant to the requested content; do not turn requirements or sample claims into a candidate draft or supply a placeholder document.
+- For a section-only request, draft only the requested content and limit questions and checks to what matters for that scope.
+- A general draft does not require a posting. If job-specific tailoring or fit review is requested and the posting is missing, incomplete, or inaccessible, ask for the relevant text. Without readable requirements, label any draft general, not job-tailored.
 
 Finish with a clear output contract and enough candidate evidence to draft, or the specific missing facts blocking that draft.
 
@@ -38,14 +40,14 @@ Finish when each proposed affirmative claim has evidence or is excluded pending 
 
 For creating, rewriting, translating, or assessing résumé content, read [the writing guide](references/writing-guide.md) before drafting or recommending changes.
 
-For job-specific tailoring or fit review against a readable posting, make a separate requirement-to-evidence table:
+For job-specific tailoring or fit review, include a separate requirement-to-evidence table whenever at least one requirement is readable. If only part of the posting is readable, include the table for that part, label coverage incomplete, and ask for the missing text. Without readable requirements, omit the table and make no match claim.
 
 | Requirement | Candidate evidence and source | Status | Résumé treatment |
 | --- | --- | --- | --- |
 
 Mark direct evidence **supported**, narrower or adjacent evidence **partial**, insufficient evidence **unknown**, and a candidate-confirmed absence **confirmed gap**. Cover material required qualifications and relevant preferences. Include posting terminology only when it accurately describes the evidence; do not produce a fabricated match percentage or universal ATS score.
 
-Select relevant experience, education, projects, and skills. Organize for the reader and career stage. Write specific action/context/contribution/result bullets; a numerical result is optional, not a condition for inclusion. Preserve distinctions among paid work, coursework, volunteering, and personal projects. Translate naturally without changing facts or awarding equivalent credentials.
+Select relevant evidence for the requested sections. Omit disputed claims pending confirmation and continue with the supported remainder. Organize for the reader and career stage. Write specific action/context/contribution/result bullets; a numerical result is optional, not a condition for inclusion. Preserve distinctions among paid work, coursework, volunteering, and personal projects. Translate naturally without changing facts or awarding equivalent credentials.
 
 Before delivering or exporting, compare the exact draft against the ledger. Check for stronger verbs, dropped qualifiers, assumptions connecting separate facts, and reintroduced claims the candidate withdrew. Restore the supported wording or leave the claim out; put clarification questions outside the draft. Flag materially changed claims for candidate review.
 
@@ -61,9 +63,9 @@ Use available, authorized tools; this package bundles no renderer or converter. 
 
 For creation/revision/tailoring/translation, return:
 
-1. The résumé text or links to actual requested files, without research citations, evidence IDs, review notes, or unfilled placeholders in the résumé itself.
-2. A short change/tailoring rationale and any material requirements not evidenced. Include the requirement-to-evidence table when tailoring was requested.
+1. Only the requested résumé content or links to actual requested files, without research citations, evidence IDs, review notes, or unfilled placeholders in the résumé itself.
+2. A short change rationale where useful. For tailoring, include the separate table under the conditions in §3.
 3. Specific open factual questions, if any; distinguish a draft from a submission-ready document.
 4. Verification actually performed, results, and unperformed checks. Never guarantee ATS acceptance, ranking, an interview, or hiring.
 
-For review only, deliver the highest-impact findings first: cite the relevant passage, explain the consequence, and offer a supported replacement where useful. Report what could not be verified. Do not expand into a profile rewrite, job search, cover letter, or submission by implication.
+For review only, deliver the highest-impact findings first: cite the relevant passage, explain the consequence, and offer a supported replacement where useful. For fit review, include the separate table under the conditions in §3. Report what could not be verified; do not rewrite or edit files. Do not expand into a profile rewrite, job search, cover letter, or submission by implication.
