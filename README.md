@@ -26,7 +26,7 @@ This repository contains instructions and references—not an ATS scanner, autom
 | Need | Skill | Expected result |
 | --- | --- | --- |
 | Create or improve an industry résumé | [resume-writing](skills/resume-writing/SKILL.md) | A concise, factual draft with relevant experience and clear accomplishment bullets |
-| Tailor to a job description | [resume-writing](skills/resume-writing/SKILL.md) | Supported terminology, a separate requirement-to-evidence table, and honest gaps |
+| Tailor to a job description | [resume-writing](skills/resume-writing/SKILL.md) | Supported terminology and a separate requirement-to-evidence table for readable requirements |
 | Review readability and ATS risks | [resume-writing](skills/resume-writing/SKILL.md) | Prioritized findings and specific corrections, without changing files unless requested |
 | Prepare a scholarly record | [academic-cv](skills/academic-cv/SKILL.md) | A field-appropriate CV covering relevant research, teaching, outputs, and service |
 | Translate an industry résumé | [resume-writing](skills/resume-writing/SKILL.md) | Natural target-language wording without changing credentials or achievements |
@@ -44,32 +44,30 @@ git clone https://github.com/rizariaputrawira/cv-resume-skills.git
 cd cv-resume-skills
 ```
 
-No package installation is needed to read the guidance or draft text. Your agent needs authorized access to the candidate material. Binary exports additionally require suitable document tools; this repository does not install them.
+Open the checkout as your agent's workspace. With authorized file reading, you can run the example below without installing a skill or supplying private files.
 
-Keep real candidate notes and generated documents in `.local/`, which is Git-ignored, or another private workspace you choose. Do not put real candidate data in `examples/`.
+### 2. Try a synthetic request
 
-### 2. Choose the right skill
+```text
+Read skills/resume-writing/SKILL.md and follow it, including applicable linked references. Synthetic example: I need a CV for a US industry job. Draft only my Experience entry. I was a Data Analyst at Example Retail, 2024–2025, and built SQL duplicate checks for Finance’s monthly sales reports. No savings were measured. Return English Markdown in chat; do not change any files.
+```
+
+One supported bullet: “Built SQL checks to flag duplicate records in Finance's monthly sales reports.”
+
+Expect one Experience entry, with no invented result or claim of certification.
+
+Also try the [synthetic academic CV](examples/requests.md#academic-cv-for-a-teaching-fellowship) or [synthetic LinkedIn profile](examples/requests.md#linkedin-headline-and-about).
+
+### 3. Choose a skill for your own material
 
 - **Company/job application:** use `resume-writing`, including when the destination calls the document a “CV.”
 - **Academic/research application:** use `academic-cv`, especially when publications, teaching, fellowships, and scholarly service are central.
 - **LinkedIn profile:** use `linkedin-profile` for section rewrites, an audit, visibility advice, or checking it against a supplied résumé/CV.
 - **Unclear purpose:** the agent should clarify before imposing a format.
 
-### 3. Ask your agent to read the skill
+Use the chosen skill's entrypoint in your prompt. Replace the synthetic facts with pasted redacted notes, or create your own `.local/` files and name them in the request. The private files do not ship with the checkout. `.local/` is Git-ignored, not confidential by default; consider what your agent and provider can access. Do not put real candidate data in `examples/`.
 
-This works through authorized file reading without installing anything:
-
-> Read `skills/resume-writing/SKILL.md` and follow it. Use my notes in `.local/profile.md` to draft an English résumé for a US data-analyst role. Do not invent metrics. Deliver Markdown for my review; I do not have a job posting yet.
-
-For an academic application:
-
-> Read `skills/academic-cv/SKILL.md` and follow it. Use `.local/academic-notes.md` and `.local/fellowship-call.md` to draft my CV. Preserve author order and publication status, follow the call's limits, and keep open questions outside the CV.
-
-For LinkedIn:
-
-> Read `skills/linkedin-profile/SKILL.md` and follow it. Use the headline, About text, and career notes I provide to draft profile copy for analytics recruiters. I'm job searching discreetly. Don't sign in or change anything on LinkedIn.
-
-Create or supply any private input files named in your request. See [more requests](examples/requests.md) for tailoring, review, translation, and profile cross-checks.
+See [more requests](examples/requests.md) for tailoring, review, translation, and profile cross-checks. Binary exports require suitable authorized document tools; this repository does not install them.
 
 ### Optional: install in your agent's skills directory
 
@@ -147,7 +145,13 @@ Update a clean checkout using your normal Git workflow. Review source changes be
 
 ## Verification and known limits
 
-[Verification record](docs/verification.md) separates package/link checks from source-loaded synthetic scenarios and untested integration paths.
+Optional contributor check (Node.js 22 or newer), from the checkout:
+
+```sh
+node scripts/check.mjs
+```
+
+This read-only check inventories public Markdown and license notices, checks the repository's simple frontmatter and bundled references, and resolves local links and heading anchors. It does not validate general YAML or Markdown, fetch external links, install skills, or test drafting behavior. See the [verification record](docs/verification.md) for separate source-loaded scenarios and untested integration paths.
 
 - Skills follow the [Agent Skills package format](https://agentskills.io/specification); packaging alone does not establish native host compatibility.
 - Primary career guidance and ATS documentation inform the procedures. No cross-vendor ATS test, hiring-outcome study, or certification was performed.

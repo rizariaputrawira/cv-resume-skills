@@ -41,7 +41,7 @@ Use a suitable installed read-only extractor or viewer. For example, `pdftotext`
 
 A local text check must be reported as a **text-extraction check**, not “ATS tested,” “ATS passed,” or “100% ATS compatible.” Test data can behave differently from real candidate records; never upload synthetic or real data to an ATS without explicit permission.
 
-A real export and its checks are separate outcomes. Report missing checks individually; if a check fails, correct and recheck the affected artifact when possible or report the failure. Visual inspection requires seeing the actual rendered pages. If an authorized render of a DOCX is used as a proxy, identify the renderer and do not assert pagination in other word processors.
+A real export and its checks are separate outcomes. Report missing checks individually. If a check fails during authorized creation or revision, correct and recheck the affected artifact when possible; otherwise report the failure. In review-only mode, report failures and suggest fixes without editing. Visual inspection requires seeing the actual rendered pages. If an authorized render of a DOCX is used as a proxy, identify the renderer and do not assert pagination in other word processors.
 
 ## Screening and keywords
 

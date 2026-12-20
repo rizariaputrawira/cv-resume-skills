@@ -14,9 +14,12 @@ Identify the discipline, career stage, audience, destination/language, and deliv
 
 - Route by purpose, not the word “CV.” Use this workflow for a scholarly record; ask whether the document is for academia or industry only when the purpose cannot be inferred and changes the result.
 - A mandated biosketch or structured CV is not interchangeable with a free-form CV. For drafting against a mandate, obtain the current instructions and required template before producing the form; if unavailable, ask for them, and do not label a generic CV compliant.
-- For review only, inspect the supplied material and return findings without rewriting files. A general CV is possible without a call. If call-specific tailoring is requested and the call is missing, incomplete, or inaccessible, ask for the relevant text and label any draft not call-tailored.
+- For review only, inspect the supplied material and return findings without rewriting files.
+- For drafting, start with the candidate's scholarly record or notes. If only a call is supplied, ask for personal evidence relevant to the requested content; do not turn call requirements or sample claims into a candidate draft or supply a placeholder document.
+- For a section-only request, draft only the requested content and limit questions and checks to what matters for that scope.
+- A general draft is possible without a call. If call-specific tailoring or fit review is requested and the call is missing, incomplete, or inaccessible, ask for the relevant text. Without readable requirements, label any draft general, not call-tailored.
 
-Finish with an explicit audience and output contract, or the missing instruction needed to proceed.
+Finish with an explicit audience and output contract, or the missing instruction or evidence needed to proceed.
 
 ## 2. Assemble a sourced scholarly record
 
@@ -36,9 +39,11 @@ Finish when included claims are supported and unresolved items are recorded sepa
 
 Read [the academic CV guide](references/cv-guide.md) for writing or reviewing scholarly content. Use its publication-status and referee guidance when those items are in scope.
 
-Choose relevant sections and sequence for the audience and field; prioritize teaching for a teaching-focused appointment and research outputs for a research-focused one. Keep useful scholarly detail. Do not apply an industry résumé's one-page default or keyword-driven bullet format to every publication and award.
+Choose and sequence sections within the requested scope for the audience and field; prioritize teaching for a teaching-focused appointment and research outputs for a research-focused one. Omit disputed claims pending confirmation and continue with the supported remainder. If a requested section has no supported content, omit the heading and explain why outside the CV. Keep useful scholarly detail. Do not apply an industry résumé's one-page default or keyword-driven bullet format to every publication and award.
 
-For call-specific tailoring or fit review against a readable call, include a separate requirement-to-evidence table. Mark direct evidence **supported**, narrower evidence **partial**, insufficient evidence **unknown**, and a requirement the candidate confirms they do not meet **confirmed gap**. Apply the status to the whole requirement: for example, one unconfirmed proposed referee leaves “two consenting referees” unverified, not a confirmed gap. Change emphasis, not the underlying record; do not invent a match score.
+For call-specific tailoring or fit review, include a separate requirement-to-evidence table whenever at least one requirement is readable. If only part of the call is readable, include the table for that part, label coverage incomplete, and ask for the missing text. Without readable requirements, omit the table and make no match claim.
+
+Mark direct evidence **supported**, narrower evidence **partial**, insufficient evidence **unknown**, and a requirement the candidate confirms they do not meet **confirmed gap**. Apply the status to the whole requirement: for “two consenting referees,” one consent with the second unknown is **partial**, not a confirmed gap. Change emphasis, not the underlying record; do not invent a match score.
 
 Use a consistent requested or field-appropriate citation style. Preserve authorship, output type, and visible publication status. Verify ambiguous metadata against an authorized public record when practical; do not use private manuscript details as external search terms without permission. Ask or omit unknown optional details rather than inventing them.
 
@@ -56,11 +61,11 @@ If an export is unavailable or fails, return useful text and name the missing fi
 
 ## 5. Deliver
 
-Return:
+For drafting or revision, return:
 
-1. CV text or links to actual requested files, with no workflow notes, unfilled placeholders, or evidence IDs in the CV. Scholarly citations remain part of the CV.
-2. A concise section-order/tailoring rationale; when call-tailored, the separate requirement-to-evidence table.
+1. Only the requested CV content or links to actual requested files, with no workflow notes, unfilled placeholders, or evidence IDs in the CV. Scholarly citations remain part of the CV.
+2. A concise section-order rationale where useful. For tailoring, include the separate table under the conditions in §3.
 3. Unresolved factual/bibliographic questions, omitted unsupported claims, and the need for candidate or discipline-expert review where applicable. Mark an unresolved version as a draft.
 4. Observed checks and results, plus explicit unperformed checks. No guarantees of selection, funding, ATS acceptance, or institutional endorsement.
 
-For review only, deliver prioritized, evidence-linked findings and proposed corrections instead. Do not expand into a cover letter, research statement, job search, outreach, or submission without a separate request.
+For review only, deliver prioritized, evidence-linked findings and proposed corrections instead. For fit review, include the separate table under the conditions in §3. Report what could not be verified; do not rewrite or edit files. Do not expand into a cover letter, research statement, job search, outreach, or submission without a separate request.
